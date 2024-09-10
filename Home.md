@@ -15,43 +15,43 @@ Setting up AWS Identity and Access Management (IAM) can seem complicated, but br
 
 * Click on "IAM" or use the search bar to locate the IAM service.
 
-Step 2: Create IAM Users
-Go to the Users Section:
+**Step 2: Create IAM Users**
+**Go to the Users Section:**
 
-In the IAM dashboard, click on "Users" in the sidebar.
-Add Users:
+* 1. In the IAM dashboard, click on "Users" in the sidebar.
+* 1. Add Users:
 
-Click on "Add user."
+* 1. Click on "Add user."
 
-Enter the usernames for each team member:
+* 1. Enter the usernames for each team member:
 
-Development Team:
+* 1. Development Team:
 
-alice.smith
+* 1. alice.smith
 
-bob.johnson
+* 1. bob.johnson
 
-QA Team:
+* 1. QA Team:
 
-carol.white
+* 1. carol.white
 
-dave.brown
+* 1. dave.brown
 
-Operations Team:
+* 1. Operations Team:
 
-[eve.green](http://eve.green/)
+* 1. [eve.green](http://eve.green/)
 
-frank.lee
+* 1. frank.lee
 
-Select Access Types:
+* 1. Select Access Types:
 
-For each user, select both "Programmatic access" and "AWS Management Console access."
-Set Permissions:
+* 1. For each user, select both "Programmatic access" and "AWS Management Console access."
+* 1. Set Permissions:
 
-Choose to attach existing policies directly or create custom policies later.
-Review and Create:
+* 1. Choose to attach existing policies directly or create custom policies later.
+* 1. Review and Create:
 
-Review the user details and click "Create user."
+* 1. Review the user details and click "Create user."
 
 
 Step 3: Create IAM Groups
